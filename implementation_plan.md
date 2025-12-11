@@ -59,7 +59,8 @@
 ## 5. 디렉토리 구조도
 ```
 NAAI/
-├── 00.Documents/       # 기획서, 계획, 프레젠테이션
+├── 00.Documents/
+│   └── NAAI_doc/       # 기획서, 계획, 프레젠테이션 (이동됨)
 ├── 99.Implements/
 │   ├── NAAI_app/
 │   │   └── na_ai_app/  # Flutter 애플리케이션
